@@ -54,9 +54,9 @@
   <!-- Hardware -->
   <project path="hardware/interfaces" name="android_hardware_interfaces" groups="pdk,sysui-studio" remote="rising" />
   <project path="hardware/lineage/wfd" name="android_hardware_lineage_wfd" remote="rising" />
-  <project path="hardware/qcom-caf/sm8450-6.6/audio/pal" name="android_vendor_qcom_opensource_arpal-lx" groups="qcom,waipio-6.6-vendor" remote="rising" revision="seventeen-qpr2-sm8450-6.6" />
-  <project path="hardware/qcom-caf/sm8450-6.6/audio/primary-hal" name="android_hardware_qcom_audio-ar" groups="qcom,waipio-6.6-vendor" remote="rising" revision="seventeen-qpr2-sm8450-6.6" />
-  <project path="hardware/qcom-caf/sm8450-6.6/display/hal" name="android_hardware_qcom_display" groups="qcom" remote="rising" revision="seventeen-qpr2-sm8450-6.6" />
+  <project path="hardware/qcom-caf/sm8450-6.6/audio/pal" name="android_vendor_qcom_opensource_arpal-lx" groups="qcom,waipio-6.6-vendor" remote="pixelos" revision="seventeen-qpr2-caf-sm8450-6.6" />
+  <project path="hardware/qcom-caf/sm8450-6.6/audio/primary-hal" name="android_hardware_qcom_audio-ar" groups="qcom,waipio-6.6-vendor" remote="pixelos" revision="seventeen-qpr2-caf-sm8450-6.6" />
+  <project path="hardware/qcom-caf/sm8450-6.6/display/hal" name="android_hardware_qcom_display" groups="qcom" remote="pixelos" revision="seventeen-qpr2-caf-sm8450-6.6" />
 
   <!-- Infrastructure -->
   <project path="rising/android" name="android" remote="rising" />
